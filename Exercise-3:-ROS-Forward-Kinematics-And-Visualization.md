@@ -40,4 +40,5 @@ Try using the gui-sliders to move the robot.
 image::images/rviz_robot.png[rviz robot]
 [[images/rviz_robot.png]]
 
+
 # Part 2 – Launching the real robot
